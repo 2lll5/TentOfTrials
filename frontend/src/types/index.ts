@@ -71,3 +71,17 @@ export interface FeatureFlags {
   betaFeatures: boolean;
   experimental: boolean;
 }
+
+// frontend/src/types/index.ts
+
+export interface ApiResponse<T> {
+  data: T;
+}
+
+export interface ApiError {
+  status: number;
+  message: string;
+  details: any;
+  requestId: string;
+  path: string;
+}
